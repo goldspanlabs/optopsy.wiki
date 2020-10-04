@@ -8,7 +8,7 @@ All functions defined in this page have the following common parameters:
 * **otm_pct_interval** (_float, default: 0.05_): A percentage numeral representing the OTM percent to group generated strategies by. _(formula: (strike - underlying price) / strike)_
 * **max_otm_pct** (_float, default: 1.00_): Maximum OTM percentage to consider when generating strategy
 * **min_bid_ask** (_float, default: 0.05_): The smallest bid/ask price to consider on entry. This is generally the price at which the option is considered worthless
-* **side** (_str, default: "None"_): The side of the strategy to return in output. Possible values are `"long", "short"`
+* **side** (_str, default: "long"_): The side of the strategy to return in the output, if set to neither "long" or "short" returns both sides.
 * **drop_nan** (_bool, default: True_): Remove rows where NaN were returned, likely due to insufficient data 
 * **raw** (_bool, default: False_): Return generated trades without grouping by dte_interval and otm_pct_interval. Use this flag to return trades only.
 
