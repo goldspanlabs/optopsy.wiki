@@ -1,5 +1,4 @@
-optopsy.single_calls
-**(data, dte_interval=7, max_entry_dte=180, exit_dte=0, otm_pct_interval= 0.05, max_otm_pct=1, min_bid_ask=0.05, side=None, drop_nan=True, raw=False)**
+### optopsy.single_calls(data, dte_interval=7, max_entry_dte=180, exit_dte=0, otm_pct_interval= 0.05, max_otm_pct=1, min_bid_ask=0.05, side=None, drop_nan=True, raw=False)
 
 Generate combinations of call strategies on the specified dataset.
 
@@ -15,3 +14,13 @@ Generate combinations of call strategies on the specified dataset.
 * **side** (_str, default: "None"_): The side of the strategy to return in output. Possible values are `"long", "short"`
 * **drop_nan** (_bool, default: True_): Remove rows where NaN were returned, likely due to insufficient data 
 * **raw** (_bool, default: False_): Return generated trades without grouping by dte_interval and otm_pct_interval. Use this flag to return trades only.
+
+---
+
+### optopsy.single_puts(data, dte_interval=7, max_entry_dte=180, exit_dte=0, otm_pct_interval= 0.05, max_otm_pct=1, min_bid_ask=0.05, side=None, drop_nan=True, raw=False)
+
+Generate combinations of put strategies on the specified dataset.
+
+**Parameters** 
+
+_Same parameters as `single_calls` function above_ 
