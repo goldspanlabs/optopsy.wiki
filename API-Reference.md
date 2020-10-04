@@ -19,17 +19,11 @@ All functions defined in this page have the following common parameters:
 ## optopsy.single_calls
 Generates all combinations of call strategies on the specified dataset.
 
-***
-
 ## optopsy.single_puts
 Generates all combinations of put strategies on the specified dataset.
 
-***
-
 ## optopsy.straddles
 Generates all valid combinations of straddles on the specified dataset.
-
-***
 
 ## optopsy.strangles
 Generates all valid combinations of strangles on the specified dataset.
