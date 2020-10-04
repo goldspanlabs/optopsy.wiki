@@ -2,7 +2,7 @@
 All functions defined in this page have the following common parameters:
 
 * **data** (_pandas.DataFrame, required_): Pandas DataFrame containing the data to generate calls strategies for
-* **dte_interval** (_int, default: 7_): An integer representing the exit 'days to expiration' to group generated strategies by
+* **dte_interval** (_int, default: 7_): An integer representing the amount of days to group by, used for "Days to Expiration"
 * **max_entry_dte** (_int, default: 180_): An integer representing the max days to expiration on entry to consider
 * **exit_dte** (_int, default: 0_): An integer representing the days to expiration on exit, defaults to exit on expiration date
 * **otm_pct_interval** (_float, default: 0.05_): A percentage numeral representing the OTM percent to group generated strategies by. _(formula: (strike - underlying price) / strike)_
