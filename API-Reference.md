@@ -10,7 +10,7 @@ All functions defined in this page have the following common parameters:
 * **min_bid_ask** (_float, default: 0.05_): The smallest bid/ask price to consider on entry. This is generally the price at which the option is considered worthless
 * **side** (_str, default: "long"_): The side of the strategy to return in the output, if set to neither "long" or "short" returns both sides.
 * **drop_nan** (_bool, default: True_): Remove rows where NaN were returned, likely due to insufficient data 
-* **raw** (_bool, default: False_): Return generated trades without grouping by dte_interval and otm_pct_interval. Use this flag to return trades only.
+* **raw** (_bool, default: False_): Return generated trades without grouping by dte_interval and otm_pct_interval. Use this flag to return trades only. **It's not recommend to set this parameter to True, as large amounts of trades maybe generated depending on strategy**
 
 
 ***
