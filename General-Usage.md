@@ -1,4 +1,4 @@
-All Optopsy functions are exposed in optopsy.* namespace, please consult the sidebar to see API reference for all option strategies currently supported.
+All Optopsy functions are exposed in the optopsy.* namespace, please consult the sidebar to see API reference for all option strategies currently supported.
 
 Optopsy does not fetch or maintain your dataset, you are free to use data from anywhere as you require. All of Optopsy's strategy functions expect a pandas DataFrame as the first parameter with the following columns and data types:
 
