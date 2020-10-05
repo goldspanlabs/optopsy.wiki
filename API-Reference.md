@@ -19,11 +19,23 @@ All functions defined in this page have the following common parameters:
 ## optopsy.single_calls
 Generates all combinations of call strategies on the specified dataset.
 
+Expected runtimes on Macbook Pro 15-inch, Mid 2015, Quad-core i7, 2.2Ghz, 16Gb Ram:
+* CSV file size 65MB with default parameters: **~7 secs**
+
 ## optopsy.single_puts
 Generates all combinations of put strategies on the specified dataset.
+
+Expected runtimes on Macbook Pro 15-inch, Mid 2015, Quad-core i7, 2.2Ghz, 16Gb Ram:
+* CSV file size 65MB with default parameters: **~7 secs**
 
 ## optopsy.straddles
 Generates all valid combinations of straddles on the specified dataset.
 
+Expected runtimes on Macbook Pro 15-inch, Mid 2015, Quad-core i7, 2.2Ghz, 16Gb Ram:
+* CSV file size 65MB with default parameters: **~10 secs**
+
 ## optopsy.strangles
 Generates all valid combinations of strangles on the specified dataset.
+
+Expected runtimes on Macbook Pro 15-inch, Mid 2015, Quad-core i7, 2.2Ghz, 16Gb Ram:
+* CSV file size 65MB with default parameters: **~43 secs**
