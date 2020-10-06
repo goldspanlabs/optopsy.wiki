@@ -38,4 +38,4 @@ Expected runtimes on Macbook Pro 15-inch, Mid 2015, Quad-core i7, 2.2Ghz, 16Gb R
 Generates all valid combinations of strangles on the specified dataset.
 
 Expected runtimes on Macbook Pro 15-inch, Mid 2015, Quad-core i7, 2.2Ghz, 16Gb Ram:
-* CSV file size 65MB with default parameters: **~43 secs**
+* CSV file size 65MB with default parameters: **~13 secs**
