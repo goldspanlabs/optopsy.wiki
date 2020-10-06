@@ -3,10 +3,10 @@ All functions defined in this page have the following common parameters:
 
 * **data** (_pandas.DataFrame, required_): Pandas DataFrame containing the data to generate calls strategies for
 * **dte_interval** (_int, default: 7_): An integer representing the amount of days to group by, used for "Days to Expiration"
-* **max_entry_dte** (_int, default: 180_): An integer representing the max days to expiration on entry to consider
+* **max_entry_dte** (_int, default: 90_): An integer representing the max days to expiration on entry to consider
 * **exit_dte** (_int, default: 0_): An integer representing the days to expiration on exit, defaults to exit on expiration date
 * **otm_pct_interval** (_float, default: 0.05_): A percentage numeral representing the OTM percent to group generated strategies by. _(formula: (strike - underlying price) / strike)_
-* **max_otm_pct** (_float, default: 1.00_): Maximum OTM percentage to consider when generating strategy
+* **max_otm_pct** (_float, default: 0.5_): Maximum OTM percentage to consider when generating strategy
 * **min_bid_ask** (_float, default: 0.05_): The smallest bid/ask price to consider on entry. This is generally the price at which the option is considered worthless
 * **side** (_str, default: "long"_): The side of the strategy to return in the output, if set to neither "long" or "short" returns both sides.
 * **drop_nan** (_bool, default: True_): Remove rows where NaN were returned, likely due to insufficient data 
