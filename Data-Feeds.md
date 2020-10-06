@@ -7,13 +7,13 @@ This is a convenience function to map your CSV file to the expected internal col
 
 **Parameters**
 * **file_path** (_str, required_): A string representing the _relative_ filepath to search for the data file
-* **underlying_symbol** (_int, optional): An integer to map the column number of the CSV file to use for the option's symbol.  
-* **underlying_price** (_int, optional_): Same as above, for underlying stock price.
+* **underlying_symbol** (_int, optional): An integer to map the column number of the CSV file to use for the option's underlying stock symbol.  
+* **underlying_price** (_int, optional_): Same as above, for underlying stock price. Column should be of type float/int
 * **option_type** (_int, optional_): Same as above, for underlying option type. The column must be of string type containing at least the characters 'c' or 'p' for calls/puts.
-* **expiration** (_int, optional_): Same as above, for option's expiration date.
-* **quote_date** (_int, optional_): Same as above, for option's quote date.
-* **strike** (_int, optional_): Same as above, for option's strike price.
-* **bid** (_int, optional_): Same as above, for option's bid price.
-* **ask** (_int, optional_): Same as above, for options' ask price.
+* **expiration** (_int, optional_): Same as above, for option's expiration date. Column should be parsable to datetime64[ns]
+* **quote_date** (_int, optional_): Same as above, for option's quote date. Column should be parsable to datetime64[ns]
+* **strike** (_int, optional_): Same as above, for option's strike price. Column should be of type float/int
+* **bid** (_int, optional_): Same as above, for option's bid price. Column should be of type float/int
+* **ask** (_int, optional_): Same as above, for options' ask price. Column should be of type float/int
 
 Under the hood it uses pandas `read_csv` function to perform the import. If you encounter any issues using this function, it is advised to just use pandas import functions to manually create the formatted DataFrames.
