@@ -9,7 +9,7 @@ This is a convenience function to map your CSV file to the expected internal col
 * **file_path** (_str, required_): A string representing the _relative_ filepath to search for the data file
 * **underlying_symbol** (_int, optional): An integer to map the column number of the CSV file to use for the option's symbol.  
 * **underlying_price** (_int, optional_): Same as above, for underlying stock price.
-* **option_type** (_int, optional_): Same as above, for underlying option type. Must be a string containing 'c' or 'p' for calls/puts.
+* **option_type** (_int, optional_): Same as above, for underlying option type. The column must be of string type containing at least the characters 'c' or 'p' for calls/puts.
 * **expiration** (_int, optional_): Same as above, for option's expiration date.
 * **quote_date** (_int, optional_): Same as above, for option's quote date.
 * **strike** (_int, optional_): Same as above, for option's strike price.
