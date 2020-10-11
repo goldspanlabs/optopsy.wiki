@@ -14,7 +14,7 @@ All functions defined in this page have the following common parameters:
 
 ***
 ## Strategy Function List
-All statistics generated from Optopsy functions below are for **percentage change**
+All statistics generated from Optopsy functions below are for **percentage change**.
 
 ### Singles
 #### optopsy.long_calls
