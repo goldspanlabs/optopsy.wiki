@@ -13,28 +13,41 @@ All functions defined in this page have the following common parameters:
 
 
 ***
+## Strategy Functions
+All statistics generated from Optopsy functions below are for **percentage change**
 
+## optopsy.long_calls
+Generates all combinations of long call strategies on the specified dataset. 
 
-## optopsy.single_calls
-Generates all combinations of call strategies on the specified dataset.
+## optopsy.short_calls
+Generates all combinations of short call strategies on the specified dataset. 
 
-Expected runtimes on Macbook Pro 15-inch, Mid 2015, Quad-core i7, 2.2Ghz, 16Gb Ram:
-* CSV file size 65MB with default parameters: **~7 secs**
+## optopsy.long_puts
+Generates all combinations of long put strategies on the specified dataset.
 
-## optopsy.single_puts
-Generates all combinations of put strategies on the specified dataset.
+## optopsy.short_puts
+Generates all combinations of short put strategies on the specified dataset.
 
-Expected runtimes on Macbook Pro 15-inch, Mid 2015, Quad-core i7, 2.2Ghz, 16Gb Ram:
-* CSV file size 65MB with default parameters: **~7 secs**
+## optopsy.long_straddles
+Generates all valid combinations of long straddles on the specified dataset.
 
-## optopsy.straddles
-Generates all valid combinations of straddles on the specified dataset.
+## optopsy.short_straddles
+Generates all valid combinations of short straddles on the specified dataset.
 
-Expected runtimes on Macbook Pro 15-inch, Mid 2015, Quad-core i7, 2.2Ghz, 16Gb Ram:
-* CSV file size 65MB with default parameters: **~10 secs**
+## optopsy.long_strangles
+Generates all valid combinations of long strangles on the specified dataset.
 
-## optopsy.strangles
-Generates all valid combinations of strangles on the specified dataset.
+## optopsy.short_strangles
+Generates all valid combinations of short strangles on the specified dataset.
 
-Expected runtimes on Macbook Pro 15-inch, Mid 2015, Quad-core i7, 2.2Ghz, 16Gb Ram:
-* CSV file size 65MB with default parameters: **~13 secs**
+## optopsy.long_call_spreads
+Generates all valid combinations of long call spreads on the specified dataset.
+
+## optopsy.short_call_spreads
+Generates all valid combinations of short call spreads on the specified dataset.
+
+## optopsy.long_put_spreads
+Generates all valid combinations of long put spreads on the specified dataset.
+
+## optopsy.short_put_spreads
+Generates all valid combinations of short put spreads on the specified dataset.
