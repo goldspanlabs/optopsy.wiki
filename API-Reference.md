@@ -16,38 +16,42 @@ All functions defined in this page have the following common parameters:
 ## Strategy Functions
 All statistics generated from Optopsy functions below are for **percentage change**
 
-## optopsy.long_calls
+### Singles
+#### optopsy.long_calls
 Generates all combinations of long call strategies on the specified dataset. 
 
-## optopsy.short_calls
+#### optopsy.short_calls
 Generates all combinations of short call strategies on the specified dataset. 
 
-## optopsy.long_puts
+#### optopsy.long_puts
 Generates all combinations of long put strategies on the specified dataset.
 
-## optopsy.short_puts
+#### optopsy.short_puts
 Generates all combinations of short put strategies on the specified dataset.
 
-## optopsy.long_straddles
+### Straddles
+#### optopsy.long_straddles
 Generates all valid combinations of long straddles on the specified dataset.
 
-## optopsy.short_straddles
+#### optopsy.short_straddles
 Generates all valid combinations of short straddles on the specified dataset.
 
-## optopsy.long_strangles
+### Strangles
+#### optopsy.long_strangles
 Generates all valid combinations of long strangles on the specified dataset.
 
-## optopsy.short_strangles
+#### optopsy.short_strangles
 Generates all valid combinations of short strangles on the specified dataset.
 
-## optopsy.long_call_spreads
+### Vertical Spreads
+#### optopsy.long_call_spreads
 Generates all valid combinations of long call spreads on the specified dataset.
 
-## optopsy.short_call_spreads
+#### optopsy.short_call_spreads
 Generates all valid combinations of short call spreads on the specified dataset.
 
-## optopsy.long_put_spreads
+#### optopsy.long_put_spreads
 Generates all valid combinations of long put spreads on the specified dataset.
 
-## optopsy.short_put_spreads
+#### optopsy.short_put_spreads
 Generates all valid combinations of short put spreads on the specified dataset.
